@@ -14,7 +14,7 @@
    
   $${\color{#FFD73F}\text{“my name is miles prower, but everyone calls me tails!”}}$$
   
-  $${\color{#FFD73F}\text{read my strawpage for dni info !!}}$$
+  $${\color{#FFD73F}\text{i updated the byi in my strawpage and i’d super appreciate it if you read it !}}$$
   
 
 &nbsp;
