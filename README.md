@@ -14,9 +14,9 @@
    
   $${\color{#FFD73F}\text{“my name is miles prower, but everyone calls me tails!”}}$$
   
-  $${\color{#FFD73F}\text{unwell . will probably be on dni until i feel better}}$$
+  $${\color{#FFD73F}\text{im unwell . will probably be on dni until i feel better.. which is hopefully soon !}}$$
 
-  :(
+
   
 
 &nbsp;
