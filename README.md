@@ -2,7 +2,7 @@
   
   ![](https://komarev.com/ghpvc/?username=milestailsprowers&color=FFD73F&label=believers!!)
   
-  $${\color{#FFD73F}\text{─-- ⋆⋅☆⋅⋆ ──}}$$ 
+  $${\color{#FFD73F}\text{── ⋆⋅☆⋅⋆ ──}}$$ 
   
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Asap+Condensed&size=50&duration=3000&pause=250&color=FFD73F&center=true&vCenter=true&width=600&height=100&lines=i+wanna+fly+high+!!+;so+i+can+reach+the..;highest+of+all+the+heavens+!!)](https://git.io/typing-svg)
 
