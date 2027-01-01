@@ -14,7 +14,7 @@
    
   $${\color{#FFD73F}\text{“my name is miles prower, but everyone calls me tails!”}}$$
   
-  $${\color{#FFD73F}\text{unwell . will probably be on dni until i feel better.. which is hopefully soon !}}$$
+  $${\color{#FFD73F}\text{sign my strawpage or whisper me ^^}}$$
 
 
   
